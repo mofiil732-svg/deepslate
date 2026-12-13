@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "haste": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "minecraft:haste": {
+            "amplifier": {
+              "min": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "instamine:grant_haste2"
+  }
+}
